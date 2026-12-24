@@ -1,0 +1,9 @@
+[
+  {"year":2026,"category":"regular","round":1,"name":"星野世那","name_kana":"ほしのせな","position":"投手","team":"大阪商業大","team_kana":"おおさかしょうぎょうだい","isLotteryLoss":false},
+  {"year":2026,"category":"regular","round":2,"name":"保西雅則","name_kana":"ほにしまさのり","position":"内野手","team":"日本航空石川高","team_kana":"にほんこうくういしかわこう","isLotteryLoss":false},
+  {"year":2026,"category":"regular","round":3,"name":"杉本寛斎","name_kana":"すぎもとかんさい","position":"外野手","team":"ブリティッシュコロンビア大","team_kana":"ぶりてぃっしゅころんびあだい","isLotteryLoss":false},
+  {"year":2026,"category":"regular","round":4,"name":"小金井凌生","name_kana":"こがねいりょうせい","position":"投手","team":"青森大","team_kana":"あおもりだい","isLotteryLoss":false},
+  {"year":2026,"category":"regular","round":5,"name":"木口永翔","name_kana":"きぐちえいと","position":"投手","team":"上武大","team_kana":"じょうぶだい","isLotteryLoss":false},
+  {"year":2026,"category":"regular","round":6,"name":"神里陸","name_kana":"かみざとりく","position":"捕手","team":"ENEOS","team_kana":"えねおす","isLotteryLoss":false},
+  {"year":2026,"category":"regular","round":7,"name":"坂口渉","name_kana":"さかぐちわたる","position":"外野手","team":"Honda","team_kana":"ほんだ","isLotteryLoss":false}
+]
