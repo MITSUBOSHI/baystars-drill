@@ -19,17 +19,7 @@
 }
 
 :root {
-  --home-page-bg: #f4f9ff;
-  --home-dot: rgb(0 85 165 / 5%);
-  --home-hero-start: #0068c9;
-  --home-hero-end: #00438b;
-  --home-hero-overlay: rgb(0 42 92 / 20%);
-  --home-hero-text: #ffffff;
-  --home-hero-muted: #dcebff;
-  --home-kicker-border: rgb(255 255 255 / 42%);
-  --home-kicker-bg: rgb(255 255 255 / 14%);
-  --home-title-shadow: rgb(0 31 73 / 35%);
-  --home-logo-shadow: rgb(0 20 55 / 35%);
+  --home-page-bg: #ffffff;
   --surface-card: #f9fafb;
   --surface-card-subtle: #ffffff;
   --surface-brand: #e6f0fa;
@@ -49,7 +39,6 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --home-page-bg: #0b1220;
-    --home-dot: rgb(77 156 220 / 12%);
     --surface-card: #1f2937;
     --surface-card-subtle: #111827;
     --surface-brand: #002955;
